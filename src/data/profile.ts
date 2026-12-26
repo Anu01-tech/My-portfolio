@@ -2,7 +2,7 @@ export const profile = {
   name: 'Anugraha PJ',
   headline: 'Computer Science Engineering Student | Artificial Intelligence & Machine Learning | Aspiring AI/ML Engineer',
   intro:
-    'I build machine learning and computer vision applications in Python, from model code to the interface people use. I am looking for an AI/ML internship.',
+    'I am a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning at SRM Institute of Science and Technology.I enjoy building practical machine learning and computer vision applications using Python, exploring everything from data preprocessing and model development to deploying functional applications.My interests include Machine Learning, Deep Learning, Computer Vision and Generative AI. I am currently expanding my experience through hands-on projects and research-oriented work.I am actively seeking AI/ML internship opportunities where I can contribute, learn from experienced engineers, and develop solutions to real-world problems.',
   email: 'anugraha27tech@gmail.com',
   location: 'Puducherry, India',
   linkedin: 'https://www.linkedin.com/in/anugraha-p-j/',
